@@ -1,7 +1,5 @@
 # Hi, I'm Alina Babenko 🙂
 
-### Engineering Manager & Head of QA | Platform Engineering, DevOps & AI
-
 Engineering Manager with a strong background in software quality, engineering excellence, and organizational transformation across E-commerce, FinTech, and high-load SaaS environments.
 
 I'm passionate about building reliable engineering systems, improving software delivery, and creating environments where both products and people can grow.
