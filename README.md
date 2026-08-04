@@ -14,7 +14,7 @@ Currently expanding my practical expertise through the **DevOps Developer Expert
 
 ### Platform Engineering & DevOps
 
-- Infrastructure as Code (Terraform)
+- Infrastructure as Code (Terraform, Ansible)
 - Kubernetes & Helm
 - Docker & Containerized Applications
 - GitHub Actions & Jenkins
@@ -54,11 +54,11 @@ Engineering Management • Engineering Excellence • Agile • Scrum • Organi
 
 ### Clouds
 
-Azure
+Azure, AWS
 
 ### Platform Engineering
 
-Docker • Kubernetes • Helm • Terraform • Linux • Bash • Infrastructure as Code
+Docker • Kubernetes • Helm • Terraform • Ansible • Linux • Bash
 
 ### CI/CD
 
