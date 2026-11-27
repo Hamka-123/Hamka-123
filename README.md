@@ -31,7 +31,7 @@ My engineering career started with **web development and hands-on QA** and later
 
 My technical background includes API, database, infrastructure, functional, and performance testing, SQL, log analysis, incident investigation, observability, and reliability practices.
 
-I have worked across the engineering lifecycle — from development and testing to production investigation, quality improvement, and engineering process transformation.
+I have worked across the engineering lifecycle — from requirements and testing to production investigation, quality improvement, and engineering process transformation.
 
 This foundation shaped my approach to engineering: combining **quality, automation, reliability, and delivery effectiveness** rather than treating them as separate disciplines.
 
