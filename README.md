@@ -4,7 +4,7 @@
 
 Engineering leader with a strong background in software quality, engineering excellence, and organizational transformation across E-commerce, FinTech, and high-load SaaS systems.
 
-After several years in engineering management, I'm making a deliberate transition back to hands-on engineering, currently working as an **AWS DevOps Engineer** and expanding my expertise in **DevOps, Platform Engineering, Infrastructure Automation, and AI Engineering**.
+After several years in engineering management, I'm making a deliberate deep dive into hands-on engineering, currently working as an **AWS DevOps Engineer** and expanding my expertise in **DevOps, Platform Engineering, Infrastructure Automation, and AI Engineering**.
 
 I'm open to both **hands-on DevOps / Platform Engineering roles** and **engineering leadership opportunities**.
 
@@ -15,7 +15,7 @@ I'm open to both **hands-on DevOps / Platform Engineering roles** and **engineer
 * 🐳 Docker & Containerization
 * ☸️ Kubernetes & Helm
 * 🏗️ Terraform & Ansible
-* 🚀 CI/CD — GitHub Actions & Jenkins
+* 🚀 CI/CD — GitHub Actions & Jenkins, Argo CD
 * 🐧 Linux & Bash
 * 🌐 Networking & Infrastructure Automation
 * 📊 Observability — Prometheus, Grafana & OpenTelemetry
